@@ -118,3 +118,7 @@ For bip324-mitm, there are two goals. First, to merge the current PR that separa
 - 09.11.2026 - Handle SEQ wrap around correctly in the TcpPeerTracker in `slapp-rs`: https://github.com/RazorBest/slapp-rs/pull/24
 - 09.11.2026 - Add SlappInmemoryNet, a virtual interceptor in `slapp-rs`: https://github.com/RazorBest/slapp-rs/pull/26
 - 09.11.2026 - Add integration tests that replay from pcap files in `slapp-rs`: https://github.com/RazorBest/slapp-rs/pull/28
+- 11.11.2026 - Add nfqueue max len option in `slapp-rs`: https://github.com/RazorBest/slapp-rs/pull/29
+- 13.11.2026 - Fix futures overlappin in `slapp-rs`: https://github.com/RazorBest/slapp-rs/pull/31
+- 14.11.2026 - Fix tokio wait running task not stopping in `slapp-rs`: https://github.com/RazorBest/slapp-rs/pull/33
+- 29.11.2026 - Create ci and infra for `bitcoinv2-wireshark-dissector-plugin`: https://github.com/RazorBest/bitcoinv2-wireshark-dissector-plugin/pull/2
