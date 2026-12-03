@@ -111,7 +111,7 @@ For bip324-mitm, there are two goals. First, to merge the current PR that separa
 # BIP-324 analysis (my personal project)
 - 01.11.2026 - Improve tcp state tracking for `snarf-rs`: https://github.com/RazorBest/snarf-rs/pull/18
 - 01.11.2026 - Rename `snarf-rs` to `slapp-rs`: https://github.com/RazorBest/slapp-rs/pull/19
-- 05.11.2026 - Release the bip324-decryptor: https://github.com/RazorBest/bip324-decryptor
+- 05.11.2026 - Release the `bip324-decryptor`: https://github.com/RazorBest/bip324-decryptor
     - This combines the bip324-mitm and slapp-rs libraries into a CLI that generates original pcap alongside decrypted pcap files
 - 06.11.2026 - Move nfq related implementation in a separate source file, in `slapp-rs`: https://github.com/RazorBest/slapp-rs/pull/22
 - 06.11.2026 - Make etherparse only a dev dependency in `slapp-rs`: https://github.com/RazorBest/slapp-rs/pull/23
@@ -119,6 +119,11 @@ For bip324-mitm, there are two goals. First, to merge the current PR that separa
 - 09.11.2026 - Add SlappInmemoryNet, a virtual interceptor in `slapp-rs`: https://github.com/RazorBest/slapp-rs/pull/26
 - 09.11.2026 - Add integration tests that replay from pcap files in `slapp-rs`: https://github.com/RazorBest/slapp-rs/pull/28
 - 11.11.2026 - Add nfqueue max len option in `slapp-rs`: https://github.com/RazorBest/slapp-rs/pull/29
-- 13.11.2026 - Fix futures overlappin in `slapp-rs`: https://github.com/RazorBest/slapp-rs/pull/31
+- 13.11.2026 - Fix futures overlapping in `slapp-rs`: https://github.com/RazorBest/slapp-rs/pull/31
 - 14.11.2026 - Fix tokio wait running task not stopping in `slapp-rs`: https://github.com/RazorBest/slapp-rs/pull/33
 - 29.11.2026 - Create ci and infra for `bitcoinv2-wireshark-dissector-plugin`: https://github.com/RazorBest/bitcoinv2-wireshark-dissector-plugin/pull/2
+
+# December 2026
+
+# BIP-324 analysis (my personal project)
+- 03.12.2026 - Add a 'version'-based heuristic dissector in `bitcoinv2-wireshark-dissector-plugin`: https://github.com/RazorBest/bitcoinv2-wireshark-dissector-plugin/pull/3
